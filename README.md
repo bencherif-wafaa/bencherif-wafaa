@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Wafaa 👋
 
-<!--
-**bencherif-wafaa/bencherif-wafaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Data Science Student @ University of Messina
 
-Here are some ideas to get you started:
+✈️ Background in Avionics Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Interested in:
+- Data Engineering
+- Aviation Analytics
+- Machine Learning
+- Distributed Systems
+- Blockchain Technologies
+
+🛠 Tech Stack:
+Python | SQL | Apache Spark | Apache Kafka | Solidity | Git | Linux
+
+🚀 Current Project:
+ChainProof — Blockchain File Verification System
